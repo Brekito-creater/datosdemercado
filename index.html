@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datos de Mercado CO</title>
+  <meta name="description" content="Kits, reseñas y productos estrella de hogar y herramientas en Mercado Libre, por presupuesto. Afiliado independiente.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Text:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="hero">
+    <svg class="hero-patron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hex" width="52" height="90" patternUnits="userSpaceOnUse">
+          <path d="M26 0L52 15V45L26 60L0 45V15Z M26 60L52 75V90 M0 75L26 60" fill="none" stroke="currentColor" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hex)"/>
+    </svg>
+    <div class="hero-interior">
+      <div class="marca">
+        <img class="logo" src="assets/logo.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'logo logo-texto',textContent:'DM'}))">
+        <div class="marca-texto">
+          <span class="sobretitulo">Guía de compras · Colombia</span>
+          <h1>Datos de Mercado CO</h1>
+          <p class="lema">Para tu casa y tu oficio: lo que vale la pena comprar en Mercado Libre.</p>
+        </div>
+      </div>
+      <ul class="confianza" aria-label="Lo que hacemos">
+        <li><span aria-hidden="true">✓</span> Precios con fecha</li>
+        <li><span aria-hidden="true">★</span> Reseñas reales</li>
+        <li><span aria-hidden="true">▣</span> Kits por presupuesto</li>
+      </ul>
+    </div>
+  </header>
+
+  <nav class="barra-pestanas">
+    <div class="barra-interior">
+      <div class="pestanas" role="tablist" aria-label="Secciones" id="pestanas"></div>
+    </div>
+  </nav>
+
+  <main id="contenido" aria-live="polite"></main>
+
+  <footer class="pie">
+    <p><strong>Afiliado independiente.</strong> No somos Mercado Libre. Si compras por estos enlaces podemos recibir una comisión, sin costo extra para ti.</p>
+    <p id="fecha-precios"></p>
+  </footer>
+
+  <script src="datos/catalogo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
