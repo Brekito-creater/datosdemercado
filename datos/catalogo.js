@@ -5,21 +5,23 @@ window.CATALOGO = {
     "juego-104": {
       "nombre": "Juego de herramientas combinado 104 piezas con caja",
       "precio": 110569,
-      "calificacion": 4.6,
-      "resenas": 50,
+      "precioAl": "2026-12-10",
+      "calificacion": 4.7,
+      "resenas": 33,
       "icono": "🧰",
-      "enlace": ""
+      "enlace": "https://meli.la/29nZo4Z"
     },
     "nivel-fixit": {
       "nombre": "Nivel láser Fixit con 3 burbujas y cinta métrica",
-      "precio": 27900,
+      "precio": 28500,
+      "precioAl": "2026-12-10",
       "calificacion": 4.5,
-      "resenas": 9438,
+      "resenas": 9475,
       "icono": "📏",
       "insignias": [
         "Más vendido"
       ],
-      "enlace": ""
+      "enlace": "https://meli.la/2KFi3AE"
     },
     "taladro-magnux": {
       "nombre": "Taladro inalámbrico Magnux 24V (2 baterías)",
